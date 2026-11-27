@@ -7,7 +7,7 @@ namespace String_methods__Datetime_05._08._25
     {
         static void Main(string[] args)
         {
-            // ------------
+            // ===========================
             string name = "Matrix";
             char[] chars = name.ToCharArray();
 
