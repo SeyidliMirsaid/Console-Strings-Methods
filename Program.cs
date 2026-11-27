@@ -13,7 +13,8 @@ namespace String_methods__Datetime_05._08._25
 
             for (int i = 0; i < chars.Length; i++)
             {
-                // her bir herfi gotrmek olur.
+                // her bir herfi goturmek olur.
+                Console.WriteLine(name[i]);
             }
             //Console.WriteLine(name[0]);
 
